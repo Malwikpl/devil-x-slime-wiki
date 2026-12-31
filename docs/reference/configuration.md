@@ -648,6 +648,7 @@ mastered one.
 | Option | Default | Range | Meaning |
 |---|---|---|---|
 | `humanOnly` | true | — | [Sacred Gears are born only in humans](../getting-started/first-gear.md#only-in-humans): the reincarnation roll gives a gear only to a race in the `dxdtensura:sacred_gear_hosts` tag (the Human line), Tensura's race menu takes a gear from a holder reborn as another race (with a new unique instead), and Albion's jewel grants Divine Dividing only to a human. Off, every race can roll one again |
+| `gearRefillPercent` | 0.1 | 0–100 | [How magicules come back](../getting-started/first-gear.md#how-magicules-come-back): % of the max a second that comes back of what gears and race powers took as a share of the max magicules or aura, the same for every pool and place (4% in 40 s). Refill bonuses multiply it. 0 leaves it to Tensura's own refill |
 
 ## `[race_mastery]`
 
@@ -1109,6 +1110,27 @@ class. The races' own stats, EP ranges and requirements are in `config/dxdtensur
 | `restDays` | 1 | 0–30 | In-game days she rests after being knocked out (sleeping counts). |
 | `trainingPoints` | 25 | 0–1000 | Twilight Healing mastery points a practice with her gives, once per in-game day. |
 
+## `[akeno]`
+
+[Akeno Himejima](../races/akeno.md), Rias's NPC Queen. Her hour out is `asiaOutMinutes` in [`[multiplayer]`](#multiplayer), shared with Asia.
+
+| Option | Default | Range | Meaning |
+|---|---|---|---|
+| `enabled` | true | — | Akeno Himejima, Rias's NPC Queen. Off: no Akeno at all. Rias's own [rias] enabled off turns her off too. |
+| `companion` | true | — | Rias's servants can take Akeno along; she strikes what attacks them with holy lightning. Off: nobody can. |
+| `tea` | true | — | Akeno pours tea at home: magicules and aura to full, once per in-game day per player. Off: no tea. |
+| `ep` | 150000 | 1000–10000000 | Her EP: three quarters magicules, a quarter aura (her Queen piece adds its own). |
+| `health` | 150 | 1–10000 | Her max health. |
+| `lightRank` | 2 | 0–4 | The light rank her Holy Lightning strikes at (0 Low-class to 4 Satan-class): its damage and cost come from [angel]'s Holy Lightning tables. |
+| `strongHealth` | 200 | 1–1000000 | A target with at least this much max health gets her Increased Power strike. |
+| `strikeRange` | 24 | 4–64 | How far she strikes, in blocks. |
+| `refillMinutes` | 10 | 1–120 | Minutes for her magicules to refill from empty to full. |
+| `lowPercent` | 10 | 1–50 | Below this % of her max magicules she stops striking to rest. |
+| `resumePercent` | 50 | 1–100 | She strikes again from this % of her max magicules (never below lowPercent). |
+| `catchUpBlocks` | 24 | 8–128 | Further than this many blocks behind her player, she catches up by a circle. |
+| `restDays` | 1 | 0–30 | In-game days she rests after being knocked out (sleeping counts). |
+| `trainingPoints` | 25 | 0–1000 | Holy Lightning mastery points a practice with her gives, once per in-game day. |
+
 ## `[michael]`
 
 [Michael](../races/michael.md).
@@ -1131,9 +1153,9 @@ For servers with more than one player. See [Multiplayer and servers](multiplayer
 | `bossDropReserveSeconds` | 30 | 0–600 | A boss's drops can be picked up only by those who fought it for this many seconds (0: by anyone). |
 | `bossHealthPerFighterPercent` | 50 | 0–500 | Extra boss health for each fighter past the first, as a percentage of its health. |
 | `bossHealthMaxFactor` | 4 | 1–50 | The most a boss's health can grow to from its fighters, as a multiple. |
-| `autoReleaseEnabled` | false | — | Free a one-per-server thing (Divine Dividing, Crimson Elegy, the tamed Fenrir, Rias's pieces, Michael's cards) when its holder has been offline for autoReleaseDays. |
+| `autoReleaseEnabled` | false | — | Free a one-per-server thing (Divine Dividing, Crimson Elegy, True Longinus, Annihilation Maker, Oath of Dawn, Incursio, the tamed Fenrir, Rias's pieces, Michael's cards) when its holder has been offline for autoReleaseDays. |
 | `autoReleaseDays` | 30 | 1–365 | Days offline before autoReleaseEnabled frees what they hold. |
-| `asiaOutMinutes` | 60 | 0–1440 | How long Asia stays out with a player before she goes home, in minutes (0: no limit). |
+| `asiaOutMinutes` | 60 | 0–1440 | How long Asia or Akeno stays out with a player before she goes home, in minutes (0: no limit). |
 | `noMarkKingAwayDays` | 7 | 0–365 | Leaving a King who has been offline this many days leaves no Stray Devil mark (0: it always does). |
 | `pvpHitCapPercent` | 40 | 1–100 | The most one hit of this mod's gear or skills can take from a player, as a percentage of their max health (Lore mode is exempt). |
 | `cutsceneImmunityAfterTicks` | 20 | 0–400 | On a server, how many ticks past the transformation a cutscene still keeps hits off (20 ticks a second). |
@@ -1296,6 +1318,330 @@ and [the witch](../salvation-rose/index.md#the-witch).
 | `greyRange` | 48 | 0–256 | Players this close see Red Rain's black and white. |
 | `stopRange` | 24 | 0–128 | Mobs this close stand still through Red Rain. |
 
+## `[true_longinus]`
+
+[True Longinus](../true-longinus/index.md). "The spear's attack" is the holder's whole attack while holding the spear.
+
+| Option | Default | Range | Meaning |
+|---|---|---|---|
+| `oneTrueLonginusPerWorld` | true | — | Only one player in the world can hold True Longinus. |
+| `addTrueLonginusToReincarnationPool` | true | — | In Tensura's reincarnation roll while nobody holds it. |
+| `attackNew` | 25 | 1–1000 | The spear's attack at no mastery. |
+| `attackMastered` | 75 | 1–1000 | The spear's attack at full mastery. |
+| `holyStrikePercent` | 100 | 0–1000 | Holy damage added to a hit on a dark being, % of the hit. |
+| `holyStrikeLorePercent` | 300 | 0–1000 | The same under the dxdLoreMode game rule. |
+| `barrierBypassLevel` | 2 | 0–5 | The barrier bypass level its hits carry (they break seals). |
+| `extensionReachNew` | 16 | 1–512 | Extension's reach at no mastery, blocks. |
+| `extensionReachMastered` | 48 | 1–512 | Extension's reach at full mastery, blocks. |
+| `extensionLoreReach` | 128 | 1–512 | Extension's reach under the dxdLoreMode game rule, blocks. |
+| `extensionMultiplier` | 1.5 | 0–100 | Extension's hit, times the spear's attack. |
+| `extensionWidth` | 0.6 | 0–8 | How far from the blade's line a target can stand and be hit, blocks. |
+| `extensionPrice` | 3 | 0–100 | Extension's price, % of max magicules. |
+| `extensionCooldownSeconds` | 4 | 0–3600 | Extension's cooldown, seconds. |
+| `shieldCutPercent` | 80 | 0–100 | Attack Shielding: how much of a hit from the front it takes away, %. |
+| `shieldSplitTicks` | 5 | 0–100 | Attack Shielding: the guard's first ticks, which split whatever lands. |
+| `shieldConeDegrees` | 120 | 1–360 | Attack Shielding: the width of the front it guards, degrees. |
+| `shieldPricePerSecond` | 1 | 0–100 | Attack Shielding's price each second held, % of max magicules. |
+| `shieldCooldownSeconds` | 3 | 0–3600 | Attack Shielding's cooldown after it is let go, seconds. |
+| `projectionLength` | 40 | 1–256 | Light Projection's beam length, blocks. |
+| `projectionWidth` | 3 | 0.1–32 | Light Projection's beam width, blocks. |
+| `projectionMultiplier` | 3 | 0–100 | Light Projection's hit at full charge, times the spear's attack. |
+| `projectionMinTicks` | 10 | 1–200 | Light Projection: the least gathering that fires, ticks. |
+| `projectionFullTicks` | 30 | 1–400 | Light Projection: the gathering for full strength, ticks. |
+| `projectionPrice` | 6 | 0–100 | Light Projection's price, % of max magicules. |
+| `projectionCooldownSeconds` | 12 | 0–3600 | Light Projection's cooldown, seconds. |
+| `radianceRadius` | 12 | 1–64 | Holy Radiance's reach, blocks. |
+| `radiancePercent` | 3 | 0–100 | Holy Radiance: a dark being's max health it burns each second, %. |
+| `radianceLorePercent` | 10 | 0–100 | The same under the dxdLoreMode game rule. |
+| `radiancePricePerSecond` | 1 | 0–100 | Holy Radiance's upkeep each second, % of max magicules. |
+| `destinyRange` | 64 | 1–256 | Spear of Destiny: how far a mark can be, blocks. |
+| `destinyConeDegrees` | 10 | 0–90 | Spear of Destiny: how far from the crosshair a mark can be picked, degrees. |
+| `destinyMultiplier` | 2.5 | 0–100 | Spear of Destiny's hit, times the spear's attack. |
+| `destinySpeed` | 2.4 | 0.1–16 | Spear of Destiny's flight, blocks a tick. |
+| `destinyPrice` | 5 | 0–100 | Spear of Destiny's price, % of max magicules. |
+| `destinyCooldownSeconds` | 20 | 0–3600 | Spear of Destiny's cooldown, seconds. |
+
+## `[true_longinus.balance_breaker]`
+
+[Polar Night Longinus Chakravartin](../true-longinus/index.md#polar-night-longinus-chakravartin) and its Seven Treasures. Its awakening, upkeep, time limit and cooldown are the shared ones in [`[balance_breaker]`](#balance_breaker).
+
+| Option | Default | Range | Meaning |
+|---|---|---|---|
+| `treasureRange` | 32 | 1–128 | How far a treasure's orb can be aimed, blocks. |
+| `wheelMultiplier` | 1.5 | 0–100 | The Wheel's hit, times the spear's attack. |
+| `wheelWearPercent` | 25 | 0–100 | The Wheel: durability a player's held weapon loses, % of its maximum (never its last point). |
+| `wheelWeaknessSeconds` | 5 | 0–3600 | The Wheel: how long its target is weakened, seconds. |
+| `wheelPrice` | 4 | 0–100 | The Wheel's price, % of max magicules. |
+| `wheelCooldownSeconds` | 12 | 0–3600 | The Wheel's cooldown, seconds. |
+| `womanSealSeconds` | 6 | 0–3600 | The Woman: how long a mob is sealed, seconds. |
+| `womanPlayerSealSeconds` | 3 | 0–3600 | The Woman: how long a player is sealed, seconds. |
+| `womanBossSealSeconds` | 3 | 0–3600 | The Woman: how long a boss is sealed, seconds. |
+| `womanPrice` | 5 | 0–100 | The Woman's price, % of max magicules. |
+| `womanCooldownSeconds` | 25 | 0–3600 | The Woman's cooldown, seconds. |
+| `horsePrice` | 3 | 0–100 | The Horse's price, % of max magicules. |
+| `horseCooldownSeconds` | 8 | 0–3600 | The Horse's cooldown, seconds. |
+| `elephantHeight` | 6 | 0–32 | The Elephant: how high it lifts its target, blocks. |
+| `elephantHoldTicks` | 40 | 1–400 | The Elephant: how long a mob is held up, ticks. |
+| `elephantPlayerHoldTicks` | 30 | 1–400 | The Elephant: how long a player is held up, ticks. |
+| `elephantMultiplier` | 1.5 | 0–100 | The Elephant's slam, times the spear's attack. |
+| `elephantPrice` | 4 | 0–100 | The Elephant's price, % of max magicules. |
+| `elephantCooldownSeconds` | 14 | 0–3600 | The Elephant's cooldown, seconds. |
+| `householderSeconds` | 20 | 1–3600 | The Householder: how long its warriors of light stay, seconds. |
+| `householderAttackPercent` | 35 | 0–1000 | The Householder: a warrior's hit, % of the spear's attack. |
+| `householderHealthPercent` | 25 | 0–1000 | The Householder: a warrior's health, % of the holder's (at least 20). |
+| `householderPrice` | 8 | 0–100 | The Householder's price, % of max magicules. |
+| `householderCooldownSeconds` | 45 | 0–3600 | The Householder's cooldown, seconds. |
+| `generalMultiplier` | 6 | 0–100 | The General's burst at its middle, times the spear's attack. |
+| `generalLoreMultiplier` | 10 | 0–100 | The same under the dxdLoreMode game rule. |
+| `generalEdgePercent` | 50 | 0–100 | The General's burst at its edge, % of its middle. |
+| `generalRadius` | 8 | 0.5–64 | The General's reach round its middle, blocks. |
+| `generalLoreRadius` | 12 | 0.5–64 | The same under the dxdLoreMode game rule. |
+| `generalRange` | 48 | 1–128 | How far the General can be sent, blocks. |
+| `generalPrice` | 15 | 0–100 | The General's price, % of max magicules. |
+| `generalCooldownSeconds` | 90 | 0–3600 | The General's cooldown, seconds. |
+| `pearlRange` | 16 | 0–64 | The Pearl: how near the holder a hostile must be to take the hit, blocks. |
+| `pearlCap` | 4 | 0–100 | The Pearl: the most it sends on, times the spear's attack. |
+| `pearlCooldownSeconds` | 15 | 0–3600 | The Pearl's cooldown, seconds. |
+| `orbSpearPercent` | 50 | 0–1000 | The orb turned spear after a full-strength thrust, % of the thrust's damage. |
+| `orbSpearEveryTicks` | 10 | 1–1200 | The least time between two of them, ticks. |
+| `concentrationTicks` | 70 | 1–400 | Power Concentration: how long Light Projection must gather, ticks. |
+| `concentrationMultiplier` | 7 | 0–100 | Power Concentration's hit, times the spear's attack. |
+| `concentrationWidth` | 5 | 0.1–32 | Power Concentration's beam width, blocks. |
+| `concentrationLength` | 64 | 1–256 | Power Concentration's beam length, blocks. |
+| `concentrationPrice` | 12 | 0–100 | Power Concentration's price, % of max magicules. |
+| `concentrationRestSeconds` | 20 | 0–3600 | Power Concentration: how long every treasure cools after it at least, seconds. |
+
+## `[annihilation_maker]`
+
+[Annihilation Maker](../annihilation-maker/index.md). **S** is the square root of the maker's max EP divided by 1,000.
+
+| Option | Default | Range | Meaning |
+|---|---|---|---|
+| `oneAnnihilationMakerPerWorld` | true | — | Only one player in the world can hold Annihilation Maker. |
+| `addAnnihilationMakerToReincarnationPool` | true | — | In Tensura's reincarnation roll while nobody holds it. |
+| `shadowBase` | 4 | 1–100 | Shadow points at no mastery (a Hound takes 1, a Soldier 2). The dxdLoreMode game rule doubles them. |
+| `shadowMastered` | 10 | 1–100 | Shadow points at full mastery. |
+| `holdPercentPerPoint` | 4 | 0–20 | What a monster holds of its maker's max magicules while it lives, % for each of its Shadow points. Halved under dxdLoreMode. |
+| `shadowRegrowSeconds` | 10 | 0–600 | Seconds each Shadow point of a dead monster takes to grow back, one point after the other (a Soldier's 2 take twice as long). Halved under dxdLoreMode; 0: at once. |
+| `strengthEpUnit` | 1000 | 1–1000000000 | A monster's strength S is the square root of its maker's max EP divided by this. |
+| `houndAttack` | 1.2 | 0–1000 | The Hound's bite, times S. |
+| `houndHealth` | 8 | 0.1–10000 | The Hound's health, times S. |
+| `houndFormTicks` | 10 | 1–1200 | Ticks a Hound takes to rise. |
+| `houndSpeed` | 0.34 | 0.05–2 | The Hound's walking speed. |
+| `houndSlowTicks` | 20 | 0–1200 | Ticks a bite slows for (Slowness II). |
+| `houndPounceTicks` | 60 | 1–12000 | Ticks between two pounces. |
+| `soldierAttack` | 2 | 0–1000 | The Soldier's claw, times S. |
+| `soldierHealth` | 15 | 0.1–10000 | The Soldier's health, times S. |
+| `soldierFormTicks` | 20 | 1–1200 | Ticks a Soldier takes to rise. |
+| `soldierSpeed` | 0.25 | 0.05–2 | The Soldier's walking speed. |
+| `soldierBeam` | 3 | 0–1000 | The Soldier's eye beam, times S. |
+| `soldierBeamTicks` | 80 | 1–12000 | Ticks between two eye beams. |
+| `soldierBeamRange` | 24 | 1–64 | How far the eye beam reaches, blocks. |
+| `soldierBeamMinRange` | 3.5 | 0–64 | Nearer than this the Soldier claws instead, blocks. |
+| `soldierBeamWindupTicks` | 6 | 0–200 | Ticks the Soldier stands still before the beam. |
+| `wyvernAttack` | 1.8 | 0–1000 | The Wyvern's claw, times S. |
+| `wyvernDive` | 3.6 | 0–1000 | The Wyvern's dive, times S. |
+| `wyvernHealth` | 12 | 0.1–10000 | The Wyvern's health, times S. |
+| `wyvernFormTicks` | 30 | 1–1200 | Ticks a Wyvern takes to rise. |
+| `wyvernSpeed` | 0.6 | 0.1–2.5 | How fast a Wyvern flies by itself, blocks a tick. It goes faster to keep up with its holder. |
+| `wyvernDiveTicks` | 50 | 1–12000 | Ticks between two dives. |
+| `wyvernRideSpeed` | 0.8 | 0.1–3 | How fast a Wyvern flies with its holder on its back, blocks a tick. |
+| `wyvernSprintSpeed` | 1.2 | 0.1–3 | How fast it flies with its holder sprinting, blocks a tick. |
+| `goliathAttack` | 4 | 0–1000 | The Goliath's fist, times S. |
+| `goliathSlam` | 4 | 0–1000 | The Goliath's slam, times S. |
+| `goliathHealth` | 50 | 0.1–10000 | The Goliath's health, times S. |
+| `goliathFormTicks` | 60 | 1–1200 | Ticks a Goliath takes to rise. |
+| `goliathSpeed` | 0.2 | 0.05–2 | The Goliath's walking speed. |
+| `goliathSlamTicks` | 80 | 1–12000 | Ticks between two slams. |
+| `goliathSlamRange` | 4 | 0–32 | How far round its body the slam reaches, blocks. |
+| `goliathDrawRange` | 12 | 0–64 | Mobs this near a Goliath and after its holder turn on the Goliath instead, blocks. 0: none do. |
+| `createGapTicks` | 10 | 1–1200 | Ticks between two monsters while Create is held. |
+| `commandRange` | 64 | 1–128 | How far Command and Unmake reach, and how far from its maker a monster fights, blocks. |
+| `followLeash` | 48 | 8–256 | A following monster further than this from its maker comes back through the shadow, blocks. |
+| `pickRange` | 16 | 1–64 | A following monster looks for enemies this far round its maker, blocks. |
+| `holdPickRange` | 8 | 1–64 | A monster holding a spot looks for enemies this far round it, blocks. |
+| `holdChaseRange` | 16 | 1–64 | A monster holding a spot chases this far from it, blocks. |
+| `mawRange` | 24 | 1–64 | Shadow Maw's reach, blocks. |
+| `mawReach` | 6 | 0–64 | How high over the ground the Maw still catches its target, blocks. |
+| `mawDamage` | 4 | 0–1000 | The Maw's bite, times S. |
+| `mawHoldTicks` | 30 | 0–1200 | Ticks the Maw holds what it bit. |
+| `mawShortHoldTicks` | 10 | 0–1200 | The same for a player or a boss. |
+| `mawPricePercent` | 5 | 0–100 | Shadow Maw's price, % of max magicules. |
+| `mawCooldownSeconds` | 8 | 0–3600 | Shadow Maw's cooldown, seconds. |
+| `hordeGapTicks` | 8 | 1–1200 | Ticks between two Shadelings while the Horde's key is held. Halved under dxdLoreMode. |
+| `hordeMost` | 16 | 1–64 | Shadelings out at once at most. |
+| `hordeLifeTicks` | 240 | 1–12000 | Ticks a Shadeling lives before it sinks back. |
+| `hordeCooldownSeconds` | 25 | 0–3600 | The Horde's cooldown, from when its key is let go, seconds. |
+| `hordeSpread` | 6 | 1–16 | How far round the holder the Horde's shadow spreads, blocks. |
+| `hordePricePercent` | 1 | 0–100 | What each Shadeling costs, % of the holder's max magicules. |
+| `hordeWalkPercent` | 40 | 0–100 | How fast the holder walks while the Horde's key is held, % of their speed. |
+| `shadelingAttack` | 0.6 | 0–1000 | A Shadeling's bite, times S. |
+| `shadelingHealth` | 1 | 0.1–10000 | A Shadeling's health, times S. |
+| `shadelingRange` | 24 | 0–64 | How far a Shadeling looks for an enemy, blocks. |
+| `studyHitPercent` | 2 | 0–100 | How much of a kind of enemy a hit between it and a monster teaches, %, once a second at most. At 100% the kind is studied for good. |
+| `studyDeathPercent` | 10 | 0–100 | The same for a monster dead to it. |
+| `antiPercent` | 40 | 0–100 | How much more an Anti-monster deals to its kind of enemy, and how much less it takes from it, %. |
+| `antiLorePercent` | 80 | 0–100 | The same for one made under the dxdLoreMode game rule. |
+| `antiDevilHolyPercent` | 25 | 0–1000 | An Anti-Devil monster's holy strike on a Devil, % of its hit. (An Anti-Dragon one's on a dragon is Ascalon's: dragonSlayerReplicaPercent.) |
+| `antiAngelLightPercent` | 25 | 0–100 | How much of light and holy damage an Anti-Angel monster takes, %, whoever deals it. |
+
+## `[oath_of_dawn]`
+
+[Oath of Dawn](../oath-of-dawn/index.md) and its Fallen Oath. "The blade's attack" is the holder's whole attack while holding the sword.
+
+| Option | Default | Range | Meaning |
+|---|---|---|---|
+| `oneOathOfDawnPerWorld` | true | — | Only one player in the world can hold it. |
+| `addOathOfDawnToReincarnationPool` | true | — | In Tensura's reincarnation roll while nobody holds it. |
+| `attackNew` | 16 | 1–1000 | The sword's attack at no mastery. |
+| `attackMastered` | 40 | 1–1000 | The sword's attack at full mastery. |
+| `chainLapseTicks` | 6 | 0–200 | A press this many ticks after a cut ends still chains on to the next cut. |
+| `chainArc` | 140 | 10–360 | The first two cuts' arc in front, degrees. |
+| `chainReach` | 3.5 | 1–16 | How far the first two cuts reach, blocks. |
+| `chainMultiplier` | 1 | 0–20 | The first two cuts, times the blade's attack. |
+| `thrustLength` | 4 | 1–16 | The thrust's line: how long, blocks. |
+| `thrustWidth` | 1 | 0.1–8 | The thrust's line: how wide, blocks. |
+| `thrustMultiplier` | 1 | 0–20 | The thrust, times the blade's attack. |
+| `crescentLength` | 4 | 0–32 | How far the thrust's crescent of wind flies, blocks. |
+| `crescentWidth` | 2.5 | 0.1–16 | How wide the crescent is, blocks. |
+| `crescentMultiplier` | 0.6 | 0–20 | The crescent, times the blade's attack. |
+| `bareBonus` | 0.2 | 0–10 | With the blade bare, each cut does this much more (0.2 = 20%). |
+| `bareLunge` | 2 | 0–8 | With the blade bare, each cut lunges this far, blocks. |
+| `galePrice` | 3 | 0–100 | Gale Release's price, % of max magicules. |
+| `galeCooldownNewTicks` | 160 | 0–72000 | Gale Release's (and Dark Blast's) cooldown at no mastery, ticks. |
+| `galeCooldownMasteredTicks` | 80 | 0–72000 | ...and at full mastery. |
+| `galeWindupTicks` | 5 | 0–100 | Gale Release: ticks of wind winding round the blade before it bursts out. |
+| `galeLength` | 14 | 1–64 | Gale Release: the tunnel's length, blocks. |
+| `galeWidth` | 3 | 0.5–16 | Gale Release: the tunnel's width, blocks. |
+| `galeMultiplier` | 1.6 | 0–20 | Gale Release, times the blade's attack. |
+| `galeKnockback` | 1.5 | 0–10 | Gale Release: how hard it throws foes back. |
+| `galeBareTicks` | 100 | 0–72000 | Gale Release leaves the blade bare this many ticks. |
+| `burstPrice` | 2 | 0–100 | Burst Step's price, % of max magicules. |
+| `burstCooldownNewTicks` | 120 | 0–72000 | Burst Step's (and Dark Burst's) cooldown at no mastery, ticks. |
+| `burstCooldownMasteredTicks` | 60 | 0–72000 | ...and at full mastery. |
+| `burstDistance` | 8 | 1–32 | Burst Step: how far it throws the holder, blocks. |
+| `burstTicks` | 4 | 1–40 | Burst Step: in this many ticks. |
+| `burstWidth` | 1.5 | 0.1–8 | Burst Step: how wide the path it cuts is, blocks. |
+| `burstMultiplier` | 1.2 | 0–20 | Burst Step, times the blade's attack. |
+| `dawnbreakPrice` | 15 | 0–100 | Dawnbreak's price, % of max magicules. |
+| `dawnbreakCooldownNewTicks` | 1200 | 0–72000 | Dawnbreak's (and Duskfall's) cooldown at no mastery, ticks. |
+| `dawnbreakCooldownMasteredTicks` | 600 | 0–72000 | ...and at full mastery. |
+| `dawnbreakChargeTicks` | 40 | 1–400 | Dawnbreak: ticks of holding to full strength. |
+| `dawnbreakQuickShare` | 0.6 | 0–1 | Dawnbreak: the strength of a quick press (1 = full). |
+| `dawnbreakMultiplier` | 4 | 0–100 | Dawnbreak at full strength, times the blade's attack. |
+| `dawnbreakLength` | 40 | 1–128 | Dawnbreak: how far the wave runs, blocks. |
+| `dawnbreakWidth` | 9 | 0.5–64 | Dawnbreak: the wave's width, blocks. |
+| `dawnbreakWideWidth` | 12 | 0.5–64 | Dawnbreak: the wave's width from 75% mastery, blocks. |
+| `dawnbreakEndRadius` | 6 | 0–32 | Dawnbreak from 75%: the pillar where it ends hits this far round, blocks. |
+| `dawnbreakEndMultiplier` | 2 | 0–100 | ...for this many times the blade's attack. |
+| `dawnbreakBareTicks` | 200 | 0–72000 | Dawnbreak leaves the blade bare this many ticks. |
+| `dawnbreakHoldRadius` | 48 | 0–128 | Dawnbreak's cutscene: mobs this near are held still for it, blocks. |
+| `dawnbreakAutoFireTicks` | 120 | 1–1200 | Dawnbreak held this many ticks fires on its own. |
+| `dawnbreakWalkFactor` | 0.35 | 0–1 | Dawnbreak: walking speed while held (1 = as usual). |
+| `dawnbreakMastery` | 3 | 0–1000 | Dawnbreak: mastery points for one that hits. |
+| `giftHealPercent` | 1 | 0–100 | The scabbard's gift: % of max health healed each beat while the sword is out. |
+| `giftHealTicks` | 40 | 1–72000 | The scabbard's gift: ticks between beats. |
+| `giftSaveCooldownTicks` | 12000 | 0–1728000 | The scabbard's gift: ticks between two saves from a killing hit. |
+| `giftUnhurtTicks` | 40 | 0–1200 | The scabbard's gift: ticks unhurt after a save. |
+| `shadowPerHealthPercent` | 2 | 0.1–100 | The Shadow: 1 for each this many % of max health lost. |
+| `shadowPerKill` | 4 | 0–100 | The Shadow: for each kill. |
+| `shadowHitsPerSecond` | 2 | 0–20 | The Shadow: at most this many foes hit count a second, 1 each. |
+| `shadowNightFactor` | 1.5 | 1–10 | The Shadow fills this many times faster at night or in Hell. |
+| `shadowDarkRaceFactor` | 1.5 | 1–10 | ...and this many times faster for a Devil or Fallen Angel holder. |
+| `shadowMaxFactor` | 2 | 1–10 | ...at most this many times faster in all. |
+| `shadowDrainAfterTicks` | 600 | 0–72000 | The Shadow drains after this many ticks out of a fight. |
+| `shadowDrainEveryTicks` | 40 | 1–72000 | ...losing 1 each this many ticks. |
+| `shadowFullHoldTicks` | 1200 | 0–72000 | A full Shadow waits this many ticks out of a fight before it drains. |
+| `fallenTicks` | 900 | 1–72000 | The Fallen Oath: the form lasts this many ticks (the Shadow burning 100 to 0). |
+| `fallenMasteredTicks` | 1500 | 1–72000 | ...this many at full mastery. |
+| `fallenKillTicks` | 60 | 0–72000 | The Fallen Oath: each kill gives this many ticks back. |
+| `fallenAttackBonus` | 0.3 | 0–10 | The Fallen Oath: the attack this much higher (0.3 = 1.3 times). |
+| `fallenSpeedBonus` | 0.1 | 0–10 | The Fallen Oath: this much faster (0.1 = 10%). |
+| `fallenDamageCut` | 0.15 | 0–1 | The Fallen Oath: this share less damage taken. |
+| `fallenAfterTicks` | 1200 | 0–72000 | After the Fallen Oath: no gift and no Shadow gain for this many ticks. |
+| `fallCooldownTicks` | 3600 | 0–1728000 | The Fall cools this many ticks after the form ends. |
+| `fallMastery` | 5 | 0–1000 | The Fall: mastery points for each. |
+| `fallHoldRadius` | 48 | 0–128 | The Fall's cutscene: mobs this near are held still for it, blocks. |
+| `darkSlamRadius` | 3 | 0–16 | The dark chain's slam: black flame bursts this far round the point, blocks. |
+| `darkSlamMultiplier` | 0.8 | 0–20 | ...for this many times the blade's attack. |
+| `darkBlastPrice` | 3 | 0–100 | Dark Blast's price, % of max magicules. |
+| `darkBlastLength` | 18 | 1–64 | Dark Blast: the blast's length, blocks. |
+| `darkBlastWidth` | 4 | 0.5–16 | Dark Blast: the blast's width, blocks. |
+| `darkBlastMultiplier` | 2 | 0–20 | Dark Blast, times the blade's attack. |
+| `darkBlastKnockback` | 2.25 | 0–10 | Dark Blast: how hard it throws foes back. |
+| `darkBlastSlowTicks` | 60 | 0–1200 | Dark Blast: ticks of Slowness II on what it hits. |
+| `darkBurstPrice` | 2 | 0–100 | Dark Burst's price, % of max magicules. |
+| `darkBurstDistance` | 10 | 1–32 | Dark Burst: how far it throws the holder, blocks. |
+| `darkBurstMultiplier` | 1.5 | 0–20 | Dark Burst, times the blade's attack on the path. |
+| `darkBurstRingRadius` | 3 | 0–16 | Dark Burst: the ring of black flame where it stops, blocks. |
+| `darkBurstRingMultiplier` | 0.8 | 0–20 | ...for this many times the blade's attack. |
+| `duskfallPrice` | 20 | 0–100 | Duskfall's price (the Fallen Oath's mode 3), % of max magicules. |
+| `duskfallMultiplier` | 5 | 0–50 | Duskfall: the dark wave, times the blade's attack at full charge. |
+| `duskfallLength` | 48 | 4–128 | Duskfall: how far the wave runs, blocks. |
+| `duskfallWidth` | 11 | 1–64 | Duskfall: the wave's width, blocks. |
+| `duskfallWideWidth` | 14 | 1–64 | ...from 75% mastery. |
+| `duskfallGreatDomeRadius` | 64 | 8–96 | Duskfall at full charge, from 75% mastery: the great dome's radius, blocks (its hit as it implodes). The wave runs this much further than duskfallLength, so the dome's near edge is where a lesser wave ends. A Duskfall that raises it is spent until the next Fall. |
+| `duskfallDomeMultiplier` | 2 | 0–50 | ...for this many times the blade's attack. |
+| `duskfallTrenchDepth` | 1 | 0–3 | Duskfall's trench along its path, blocks deep (0: none). Needs the mobGriefing and skillGriefing rules on; claims are kept. |
+| `duskfallBlastRadius` | 7 | 0–16 | Duskfall's end blast: where the wave ends the ground bursts into a crater this wide in radius, blocks, a third as deep, its blocks thrown out (0: none). Needs the mobGriefing and skillGriefing rules on; claims are kept. |
+| `duskfallGreatCraterRadius` | 24 | 0–32 | ...the great Duskfall's crater under its dome: a first blast as the wave lands, all of it as the dome implodes (0: none). |
+
+## `[incursio]`
+
+[Incursio](../incursio/index.md). Its moves are measured in the fist's attack.
+
+| Option | Default | Range | Meaning |
+|---|---|---|---|
+| `enabled` | true | — | Off: Incursio leaves the reincarnation pool, nobody can gain it and none of its keys does anything. |
+| `addToReincarnationPool` | true | — | Whether Incursio can be rolled at reincarnation (only while nobody in the world holds it). |
+| `upkeepPercent` | 0.2 | 0–100 | What the armour takes a second, percent of max magicules, on top of what comes back by itself (0.2: about 8 minutes from a full bar). |
+| `damageCutPercent` | 20 | 0–100 | How much less damage the holder takes in the armour, percent. |
+| `knockbackResistance` | 0.5 | 0–1 | Knockback resistance in the armour (0.5: half the knockback). |
+| `jumpStrength` | 0.16 | 0–2 | Jump strength added in the armour (0.16: a block higher). |
+| `speedPercent` | 10 | 0–200 | How much faster the holder runs in the armour, percent. |
+| `fistAttackBase` | 14 | 0–10000 | The fists' own attack for a new holder, added to the holder's own... |
+| `fistAttackMastered` | 34 | 0–10000 | ...and at full mastery, rising in a straight line. |
+| `kickLaunchBlocks` | 5 | 0–32 | How far the kick throws what it hits over flat ground, blocks. |
+| `releaseCooldownSeconds` | 20 | 0–3600 | Seconds until the armour can be called again after it comes off, for a new holder... |
+| `releaseCooldownSecondsMastered` | 10 | 0–3600 | ...and at full mastery. |
+| `lungePricePercent` | 3 | 0–100 | Neuntote Lunge's price, percent of max magicules. |
+| `lungeBlocks` | 7 | 1–32 | How far a Lunge goes, blocks. |
+| `lungeMultiplier` | 1.4 | 0–100 | What a Lunge hits for, times the fists' attack. |
+| `lungeCooldownSeconds` | 6 | 0–3600 | A Lunge's cooldown in seconds, for a new holder... |
+| `lungeCooldownSecondsMastered` | 3 | 0–3600 | ...and at full mastery. |
+| `castPricePercent` | 5 | 0–100 | Neuntote Cast's price, percent of max magicules, taken at the throw. |
+| `castBlocks` | 36 | 1–128 | How far a thrown Neuntote flies, blocks. |
+| `castFirst` | 2 | 0–100 | What a thrown Neuntote hits the first one in its way for, times the fists' attack... |
+| `castRest` | 1.2 | 0–100 | ...and each one after. |
+| `castCooldownSeconds` | 14 | 0–3600 | A Cast's cooldown in seconds, for a new holder... |
+| `castCooldownSecondsMastered` | 8 | 0–3600 | ...and at full mastery. |
+| `stakeTicks` | 30 | 0–1200 | How long a thrown Neuntote holds the first one it hits in place, ticks... |
+| `stakeTicksStrong` | 10 | 0–1200 | ...and when that is a boss or a player. |
+| `callHoldRadius` | 48 | 0–128 | Mobs within this many blocks stand still while the first, filmed Call plays (0: none). |
+| `platePercent` | 6 | 0.1–100 | Adapting: how much of their max health, percent, one kind of damage has to take for the armour to grow a plate against it (twice as fast when nobody dealt it: lava, drowning). Up to 5 plates of a kind, and 5 to 9 in all by mastery. |
+| `plateCutPercent` | 8 | 0–20 | How much less of its kind of damage each plate lets through, percent... |
+| `plateCutPercentLore` | 16 | 0–20 | ...and under Lore mode. |
+| `plateFadeSeconds` | 20 | 1–3600 | Seconds without a blow, taken or landed, until the oldest plate goes, and then each next one. |
+| `timeStopAdapts` | true | — | Whether each time stop that catches the holder in the armour lasts a quarter less than the one before, down to a quarter. |
+| `jawPercent` | 25 | 0–1000 | The Jaw: a hit over this much of the holder's max health, percent, loses half. |
+| `jawSeconds` | 15 | 0–3600 | Seconds until the Jaw can bite again, for a new holder... |
+| `jawSecondsMastered` | 10 | 0–3600 | ...and at full mastery. |
+| `unseenPricePercent` | 6 | 0–100 | Unseen's price, percent of max magicules. |
+| `unseenSeconds` | 8 | 1–3600 | How long Unseen lasts, seconds, for a new holder... |
+| `unseenSecondsMastered` | 15 | 1–3600 | ...and at full mastery. |
+| `unseenCooldownSeconds` | 40 | 0–3600 | Unseen's cooldown in seconds, from its end, for a new holder... |
+| `unseenCooldownSecondsMastered` | 25 | 0–3600 | ...and at full mastery. |
+| `unseenFirstHit` | 1.5 | 0–100 | What the first blow out of Unseen hits for, times itself. |
+| `unseenSenseTimes` | 2 | 0–1000 | Mobs with this many times the holder's max EP sense them through Unseen, as every boss does (0: every mob does). |
+| `descentPricePercent` | 10 | 0–100 | Descent: how much of their max magicules it costs, percent. |
+| `descentBlocks` | 24 | 2–24 | How far off a Descent comes down at the most, blocks. (The game itself allows no faster dive than 24 blocks need.) |
+| `descentLeap` | 10 | 2–10 | How high a Descent leaps under an open sky, blocks. |
+| `descentCentre` | 3.5 | 0–100 | What a Descent does where it lands, times the holder's attack... |
+| `descentEdge` | 1.5 | 0–100 | ...and at the edge, 6 blocks off; between the two it falls evenly. |
+| `descentThrowBlocks` | 4 | 0–32 | How far a Descent throws those it hits away from its landing, blocks; 0 for not at all. |
+| `descentCooldownSeconds` | 45 | 0–3600 | Seconds a Descent takes to come back, with no mastery... |
+| `descentCooldownSecondsMastered` | 25 | 0–3600 | ...and at full mastery. |
+
 ## `[lore_mode]`
 
 The numbers for [Lore mode](../lore-mode.md). The mode itself is the game rule `dxdLoreMode`, for each world. None of this does
@@ -1373,3 +1719,6 @@ Slime → Config.
 | `witchSky` | true | Near [the witch](../salvation-rose/index.md#the-witch) the sky turns to blood dusk, a vortex turns overhead, the fog closes in and ash falls. Off, the sky stays as it is |
 | `juggernautMusic` | true | Play [Juggernaut Drive's](../boosted-gear/juggernaut-drive.md#the-cutscene) song when someone near you releases the red Drive, from its cutscene to the Drive's end, on the Jukebox volume slider, in place of the game's music |
 | `crimsonElegyGrey` | true | See the world turn black and white while a [Red Rain](../crimson-elegy/index.md#red-rain) (or Ashen Cut's second) plays near you. Off, your world keeps its colour |
+| `fallenOathSong` | true | Play the [Fallen Oath's](../oath-of-dawn/index.md#the-fall) song for you from the Fall's first second and on through the form, on the Jukebox volume slider, in place of the game's music. `gearSongs` on `OFF` silences it too |
+| `fallenOathLook` | `REMAKE` | `REMAKE` draws the Fallen Oath's remade armour, visor and effects. `CLASSIC` draws the first ones, kept to compare |
+| `incursioMovingHighlight` | true | [Incursio's](../incursio/index.md#the-armour) moving light: the light slides over the armour's metal and the cape's cloth as they move. Off, the light is painted on |

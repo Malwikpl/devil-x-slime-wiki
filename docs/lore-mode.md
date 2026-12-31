@@ -59,6 +59,9 @@ with the rule off.
 | [Promotion's armour forms](#promotions-armour-forms) | 0.6% to 2.5% upkeep, the True Queen has a price and a wait | 0.1% to 0.5% upkeep, no price or wait |
 | [Sword Birth](#sword-birth) | 2 copies that fade | 16 copies that don't fade with time |
 | [Forbidden Balor View](#forbidden-balor-view) | 2 to 6 s stops | Twice as long, a player still 3 s at most |
+| [True Longinus](#true-longinus) | Holy damage equal to the hit | Three times the hit, and half prices |
+| [Annihilation Maker](#annihilation-maker) | 4 to 10 Shadow, 4% held a point | Twice the Shadow, half the held magicules |
+| [Incursio](#incursio) | A plate cuts its kind by 8% | By 16% |
 
 ## The Boost
 
@@ -222,6 +225,23 @@ for 3 seconds at most.
 [Cycle of Salvation](salvation-rose/index.md#cycle-of-salvation) has no time limit. [The witch's](salvation-rose/index.md#the-witch) legs
 strike 5 times as hard and reach twice as far, her pull reaches 48 blocks and drains three times as hard, and her raging strikes come twice
 as often. On a server, Lore mode also lifts the [40% cap](reference/multiplayer.md#player-against-player) on one blow against a player.
+
+## True Longinus
+
+[True Longinus](true-longinus/index.md)'s holy damage on a dark being is **three times** the hit, Holy Radiance burns **10%** a second, the
+Extension reaches **128 blocks**, and every price is halved. In its Balance Breaker the treasures' cooldowns are halved, the General bursts
+for **10 ×** over 12 blocks, and there is no time limit.
+
+## Annihilation Maker
+
+[Annihilation Maker](annihilation-maker/index.md) has **twice the Shadow**, and each monster holds half the magicules. Shadow Maw costs half,
+monsters form in half the time, a dead one's Shadow grows back in half the time, Shadelings come twice as fast, and an Anti-monster's 40%
+are **80%**.
+
+## Incursio
+
+[Incursio](incursio/index.md)'s plates cut their kind by **16%** each, up to 80%. The armour's upkeep is the same, so it lasts as long as in
+the normal game.
 
 ## What stays the same
 

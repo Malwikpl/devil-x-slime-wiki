@@ -107,16 +107,31 @@ world. These are plans, not promises, and the order can change.
   [anime lens](reference/looks.md#the-anime-lens)
 - **[Dragon flight](getting-started/flight.md#over-the-top)** (0.4.0): climbs and dives to straight up and down, loops over the top,
   speed lines
+- **[True Longinus](true-longinus/index.md)** (0.5.0): Cao Cao's holy spear, the strongest Longinus, with Extension, Attack Shielding, Light
+  Projection, Holy Radiance and Spear of Destiny, and its Balance Breaker, Polar Night Longinus Chakravartin, with the Seven Treasures
+- **[Annihilation Maker](annihilation-maker/index.md)** (0.5.0): Leonardo's Longinus, an army made from your shadow, with the Hound, the
+  Soldier, a Wyvern to ride, the Goliath, Shadow Maw, the Horde and Anti-monsters
+- **[Oath of Dawn](oath-of-dawn/index.md)** (0.5.0): a third Sacred Gear of our own, a holy sword hidden in wind, with Dawnbreak's wave of
+  gold light, the scabbard's gift, and the fall into the Fallen Oath with Duskfall
+- **[Incursio](incursio/index.md)** (0.5.0): a fourth Sacred Gear of our own, a living dragon armour called out of a key sword, with fists,
+  the spear Neuntote, plates that adapt, the Jaw, Unseen and Descent
+- **[Akeno Himejima](races/akeno.md)** (0.5.0): Rias's Queen as an NPC, with tea at home and Holy Lightning for the servants she goes out with
+- **New looks for Rias, Akeno and Asia** (0.5.0): whole-body models with new pixel-art faces and long hair in strands that hangs and follows them
+- **[Three cutscenes remade](reference/looks.md#cutscenes)** (0.5.0): both Scale Mails' and the True Queen's, filmed after the anime, and a game rule
+  that plays every full cutscene every time
+- **[How magicules come back](getting-started/first-gear.md#how-magicules-come-back)** (0.5.0): what a power took as a share of your maximum
+  comes back at the same pace for everyone, everywhere
 
 ## Next up
 
-- **More of Rias's peerage as NPCs**, after Asia.
+- **The rest of Incursio**: the two Molts that change the armour's shape when you're cornered, and the Hunger they feed.
+- **More of Rias's peerage as NPCs**, after Akeno and Asia.
 
 ## Between the big items
 
 - **More bosses** to fight, alongside the White Dragon Emperor and Fenrir.
 - **More Sacred Gears**, one at a time.
-- **Annihilation Maker**: Leonardo's Longinus, which creates monsters.
+- **Truth Idea** for True Longinus, and a **Balance Breaker for Annihilation Maker**.
 - **Forbidden Invade Balor the Beast**: Forbidden Balor View's Balance Breaker.
 - **Named demonic swords from the story** for Sword Birth, like Holy Eraser and Flame Delete, each with its own model.
 

@@ -117,7 +117,7 @@ The Bishop's cannons. It takes the place of Dragon Shot's mode.
 **Opening her.** Wear each of the three forms for **3 minutes**, counted across uses. The action bar counts it, and Ddraig says when each form is mastered and when the crimson is
 ready.
 
-**Entering.** The Queen mode pays **10% of your max magicules** and goes crimson. The first time, that's a 6-second cutscene, and Sneak skips it. After that it's a flash with pink
+**Entering.** The Queen mode pays **10% of your max magicules** and goes crimson. The first time, that's a 24-second cutscene, remade in **0.5.0** and filmed after the anime: white light floods out of the jewel, a crimson dome swells over you, the armour changes inside it, "CARDINAL CRIMSON PROMOTION" at the reveal, pink lightning and a last blast, with her song from its first second. Sneak skips it. After that it's a flash with pink
 shards. The jewels shine pink as she forms.
 
 **In her:**

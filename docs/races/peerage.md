@@ -53,7 +53,7 @@ Right-click a player or a monster with the case. The case opens on them and show
 
 - Kinds never mix: you can't pay with a Knight plus two Pawns.
 - **Anyone as strong as you refuses.**
-- **A Longinus holder** (the [Boosted Gear](../boosted-gear/index.md) or [Divine Dividing](../divine-dividing/index.md))
+- **A Longinus holder** (the [Boosted Gear](../boosted-gear/index.md), [Divine Dividing](../divine-dividing/index.md), [True Longinus](../true-longinus/index.md) or [Annihilation Maker](../annihilation-maker/index.md))
   takes **all 8 Pawns**, whatever their EP, and never the Queen. A King with fewer than 8 Pawns left can't take them. They
   [grow into those Pawns](#growing-into-your-pawns) as their EP climbs.
 

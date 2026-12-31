@@ -49,7 +49,7 @@ their next login. Fallen Angels never deal.
 
 Click another lit card to choose it, then **Offer**.
 
-- A **Longinus** holder ([Boosted Gear](../boosted-gear/index.md), [Divine Dividing](../divine-dividing/index.md))
+- A **Longinus** holder ([Boosted Gear](../boosted-gear/index.md), [Divine Dividing](../divine-dividing/index.md), [True Longinus](../true-longinus/index.md) or [Annihilation Maker](../annihilation-maker/index.md))
   needs the **Queen or the Ace**, whatever their EP.
 - Anyone as strong as you refuses.
 - **A card costs no magicules**: the card is the price. One card per holder; cards never stack.

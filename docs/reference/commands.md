@@ -12,13 +12,13 @@ All of them need operator permission (level 2), except `/dxdtensura incantation`
 | `/dxdtensura albion take [players]` | Takes it away again |
 | `/dxdtensura divinedividing holder` | Names the players who hold Divine Dividing in this world |
 | `/dxdtensura divinedividing release <player>` | **Takes Divine Dividing from that player** (at once if they're online, otherwise at their next login) and frees it, so the reincarnation roll and the jewel can give it again |
-| `/dxdtensura max [players]` | Puts every gear they hold at its top, for testing. Boosted Gear: the Gift, Balance Breaker awakened and trained, Juggernaut Drive's words learned, the [armour forms](../boosted-gear/promotion-forms.md)' counts filled. A holder's [Pawns](../races/peerage.md#growing-into-your-pawns) all wake. Divine Dividing: mastered, with Reduce and Compression Divider, the white Scale Mail awakened and trained, and the [white dragon's](../divine-dividing/juggernaut-drive.md) words learned. Twilight Healing: mastered, Healing Arrows and the Field open. Sword Birth: mastered, with every relic known, both blade moves and the elements open. Forbidden Balor View: mastered, with Forbidden View and Stop the World open. Absorption Line: mastered, with every power open, Vritra's set on and Vritra awake. Salvation Rose: mastered, every power open, the gem full and [Cycle of Salvation](../salvation-rose/index.md#cycle-of-salvation) awakened with no contract |
+| `/dxdtensura max [players]` | Puts every gear they hold at its top, for testing. Boosted Gear: the Gift, Balance Breaker awakened and trained, Juggernaut Drive's words learned, the [armour forms](../boosted-gear/promotion-forms.md)' counts filled. A holder's [Pawns](../races/peerage.md#growing-into-your-pawns) all wake. Divine Dividing: mastered, with Reduce and Compression Divider, the white Scale Mail awakened and trained, and the [white dragon's](../divine-dividing/juggernaut-drive.md) words learned. Twilight Healing: mastered, Healing Arrows and the Field open. Sword Birth: mastered, with every relic known, both blade moves and the elements open. Forbidden Balor View: mastered, with Forbidden View and Stop the World open. Absorption Line: mastered, with every power open, Vritra's set on and Vritra awake. Salvation Rose: mastered, every power open, the gem full and [Cycle of Salvation](../salvation-rose/index.md#cycle-of-salvation) awakened with no contract. True Longinus: mastered, with Holy Radiance and Spear of Destiny open and [Polar Night Longinus Chakravartin](../true-longinus/index.md#polar-night-longinus-chakravartin) awakened and trained |
 | `/dxdtensura sin <player>` | Shows an [Angel](../races/angels.md#sin-and-the-fall)'s hidden sin, 0 to 100 |
 | `/dxdtensura sin <player> set <0-100>` | Sets it, with what that level brings: the warning and the flicker from 50, the fall at 100 |
 | `/dxdtensura eastereggs` | Says which of the hidden easter eggs are still waiting in this world |
 | `/dxdtensura eastereggs reset` | Makes both easter eggs happen again |
 | `/dxdtensura incantation [players]` | Gives a fresh copy of Ddraig's [incantation](../boosted-gear/juggernaut-drive.md#the-incantation) book, or Albion's [words of the white dragon](../divine-dividing/juggernaut-drive.md#learning-the-words), for a lost one. Only works once the words are learned. **Anyone can use it for themselves**; giving it to other players needs operator permission |
-| `/dxdtensura cutscene play <name> [full|short] [players]` | Plays a transformation's cutscene again, as a preview, with nothing gained or lost: `balance_breaker`, `juggernaut_drive`, `white_scale_mail`, `white_juggernaut_drive`, `true_queen`, `albion_power`, `sword_of_betrayer`, `cycle_of_salvation` or `witch`. It needs no gear, and Sneak stops it |
+| `/dxdtensura cutscene play <name> [full|short] [players]` | Plays a transformation's cutscene again, as a preview, with nothing gained or lost: `balance_breaker`, `juggernaut_drive`, `white_scale_mail`, `white_juggernaut_drive`, `true_queen`, `albion_power`, `sword_of_betrayer`, `cycle_of_salvation`, `witch`, `polar_night` or `incursio` ([the Call](../incursio/index.md#the-call), which needs you on the ground and out of the armour). It needs no gear, and Sneak stops it |
 | `/dxdtensura rose light <0-100> [players]` | Sets a [Salvation Rose](../salvation-rose/index.md#the-gems-light) holder's gem as a real change would: 0 at 70% mastery or more brings the contract's offer |
 | `/dxdtensura ascalon reset` | The true [Ascalon](../boosted-gear/ascalon.md) can be found again in this world |
 | `/dxdtensura peerage release <player>` | Releases that player from a player King's [peerage](../races/peerage.md), online or not |
@@ -40,6 +40,65 @@ Operators only.
 | `/dxdtensura crimson_elegy mastery <percent>` | Sets your own Crimson Elegy's mastery, for testing |
 | `/dxdtensura crimson_elegy petals` | Gives you nine red petals, for testing [Red Rain](../crimson-elegy/index.md#red-rain) |
 | `/dxdtensura crimson_elegy cutscene full\|short` | Plays Red Rain's scene on you as a replay: nothing is held or hit |
+
+### True Longinus
+
+Operators only.
+
+| Command | What it does |
+|---|---|
+| `/dxdtensura true_longinus release <player>` | Takes [True Longinus](../true-longinus/index.md) from its holder and frees it for the world; a holder who is away loses it at their next login |
+| `/dxdtensura true_longinus holder` | Says who holds it, or that nobody does |
+| `/dxdtensura true_longinus mastery <percent>` | Sets your own True Longinus's mastery, for testing |
+| `/dxdtensura true_longinus awaken` | Awakens your [Polar Night Longinus Chakravartin](../true-longinus/index.md#polar-night-longinus-chakravartin): its full cutscene plays and the state starts free |
+
+### Annihilation Maker
+
+Operators only.
+
+| Command | What it does |
+|---|---|
+| `/dxdtensura annihilation_maker release <player>` | Takes [Annihilation Maker](../annihilation-maker/index.md) from its holder and frees it for the world; a holder who is away loses it at their next login |
+| `/dxdtensura annihilation_maker holder` | Says who holds it, or that nobody does |
+| `/dxdtensura annihilation_maker mastery <percent>` | Sets your own Annihilation Maker's mastery, for testing |
+| `/dxdtensura annihilation_maker study all <percent>` | Sets every kind's study bar, to try [Anti-monsters](../annihilation-maker/index.md#anti-monsters) without the fights |
+| `/dxdtensura annihilation_maker study devil\|angel\|dragon <percent>` | Sets the bar of one of the three great kinds |
+| `/dxdtensura annihilation_maker study mob <type> <percent>` | Sets the bar of one kind of mob |
+| `/dxdtensura annihilation_maker study line <line> <percent>` | Sets the bar of one of the mod's race lines |
+| `/dxdtensura annihilation_maker study race <race> <percent>` | Sets the bar of one race |
+
+### Oath of Dawn
+
+Operators only.
+
+| Command | What it does |
+|---|---|
+| `/dxdtensura oath_of_dawn release <player>` | Takes [Oath of Dawn](../oath-of-dawn/index.md) from its holder and frees it for the world; a holder who is away loses it at their next login |
+| `/dxdtensura oath_of_dawn holder` | Says who holds it, or that nobody does |
+| `/dxdtensura oath_of_dawn mastery <percent>` | Sets your own Oath of Dawn's mastery, for testing |
+| `/dxdtensura oath_of_dawn shadow <0-100>` | Sets your [Shadow](../oath-of-dawn/index.md#the-shadow), for testing [the Fall](../oath-of-dawn/index.md#the-fall) |
+| `/dxdtensura oath_of_dawn dawnbreak_full` | Your next [Dawnbreak](../oath-of-dawn/index.md#dawnbreak) plays its full cutscene again |
+| `/dxdtensura oath_of_dawn fall_full` | Your next Fall plays its full scene again |
+| `/dxdtensura oath_of_dawn duskfall_full` | Makes a spent [Duskfall](../oath-of-dawn/index.md#duskfall) ready again: a full charge raises the dome |
+
+### Incursio
+
+Operators only.
+
+| Command | What it does |
+|---|---|
+| `/dxdtensura incursio holder` | Says who holds [Incursio](../incursio/index.md), or that nobody does |
+| `/dxdtensura incursio release [player]` | Takes Incursio from its holder and frees it for the world; a holder who is away loses it at their next login |
+| `/dxdtensura incursio mastery <percent> [player]` | Sets Incursio's mastery, for testing |
+| `/dxdtensura incursio call full\|short [player]` | Plays [the Call](../incursio/index.md#the-call) on a holder, the filmed one or the short one. To show it to anyone, holder or not, use `/dxdtensura cutscene play incursio` |
+| `/dxdtensura incursio armour off [player]` | Breaks the armour off a holder |
+| `/dxdtensura incursio plates <kind> <0-5> [player]` | Sets a holder's [plates](../incursio/index.md#adapting) against one kind, for looking: `blade`, `shot`, `fire`, `frost`, `lightning`, `light`, `dark`, `venom` or `magic`. It can put on more than their mastery holds |
+| `/dxdtensura incursio plates clear [player]` | Takes every plate off |
+| `/dxdtensura incursio jaw [player]` | Shows [the Jaw](../incursio/index.md#the-jaw) biting ahead of a holder, without a hit |
+| `/dxdtensura incursio unseen [player]` | Puts a holder into [Unseen](../incursio/index.md#unseen), or brings them back |
+| `/dxdtensura incursio descent [player]` | Starts a [Descent](../incursio/index.md#descent) |
+
+The `plates <kind>`, `jaw`, `unseen` and `descent` commands need the armour on, and none of them takes a price, earns mastery or starts a cooldown.
 
 ### The Castle Town
 
@@ -195,6 +254,17 @@ For [Asia](../races/asia.md). All need operator permission.
 | `/dxdtensura asia reset` | Starts her over in this world |
 | `/dxdtensura asia rest clear` | Ends her rest after being knocked out |
 
+### Akeno Himejima
+
+For [Akeno](../races/akeno.md). All need operator permission.
+
+| Command | What it does |
+|---|---|
+| `/dxdtensura akeno where` | Says where she is, who she is out with and whether she rests |
+| `/dxdtensura akeno home` | Sends her back to the clubroom |
+| `/dxdtensura akeno reset` | Starts her over in this world |
+| `/dxdtensura akeno rest clear` | Ends her rest after being knocked out |
+
 ### Michael
 
 For [Michael](../races/michael.md). All need operator permission.
@@ -214,6 +284,15 @@ For [Michael](../races/michael.md). All need operator permission.
 /gamerule dxdLoreMode true
 ```
 
+### Full cutscenes
+
+Another game rule, off by default and kept per world. On, every transformation's full cutscene plays every time, as if
+it were the first: see [Looks, cutscenes and effects](looks.md#full-cutscenes-every-time).
+
+```
+/gamerule dxdFullCutscenes true
+```
+
 ## Useful Tensura commands
 
 Tensura's own commands work on Devil x Slime's skills too.
@@ -228,6 +307,10 @@ Tensura's own commands work on Devil x Slime's skills too.
 | `/tensura edit ability grant @s dxdtensura:absorption_line` | Gives you Absorption Line |
 | `/tensura edit ability grant @s dxdtensura:salvation_rose` | Gives you Salvation Rose |
 | `/tensura edit ability grant @s dxdtensura:crimson_elegy` | Gives you Crimson Elegy (refused while someone else holds it) |
+| `/tensura edit ability grant @s dxdtensura:true_longinus` | Gives you True Longinus (refused while someone else holds it) |
+| `/tensura edit ability grant @s dxdtensura:annihilation_maker` | Gives you Annihilation Maker (refused while someone else holds it) |
+| `/tensura edit ability grant @s dxdtensura:oath_of_dawn` | Gives you Oath of Dawn (refused while someone else holds it) |
+| `/tensura edit ability grant @s dxdtensura:incursio` | Gives you Incursio (refused while someone else holds it) |
 | `/tensura edit race @s set dxdtensura:seraph` | Makes you a Seraph, to try the [Brave Saints](../races/brave-saints.md) |
 | `/tensura edit ability mastery @s dxdtensura:boosted_gear 400` | Sets the mastery: 400 is the Base form, `max` the Boosted Gear Gift, `0` back to Initial |
 | `/ability set dxdtensura:boosted_gear <mode> <slot>` | Puts a mode on an ability slot (1 to 3). See the mode numbers on the [Boosted Gear](../boosted-gear/index.md#modes) and [Divine Dividing](../divine-dividing/index.md#modes) pages |

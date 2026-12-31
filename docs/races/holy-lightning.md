@@ -34,6 +34,7 @@ Mastery shows on Tensura's skill screen, out of **500**.
 | A use (a strike you paid for, or a storm started) | 1, times your Ability Mastery Gain |
 | A hit | 2 |
 | A kill | 2 |
+| Practising with [Akeno](akeno.md) at home, once an in-game day | 25 |
 
 Holding the Blast and trying to learn the storm earn none. **Full mastery opens the Thunderlight Blast**. Holders from before
 0.1.92 keep the skill and start at 0.

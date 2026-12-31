@@ -2,10 +2,13 @@
 
 Rias Gremory, president of the Occult Research Club, is an **NPC King**, added in **0.1.60**. She has her own set of 15
 [Evil Pieces](peerage.md) and offers them to every player, so you can join a peerage in single player too. There's one
-Rias per world, and her pieces go to whoever comes first. [Asia Argento](asia.md), her Bishop, has a page of her own.
+Rias per world, and her pieces go to whoever comes first. [Akeno Himejima](akeno.md), her Queen, and
+[Asia Argento](asia.md), her Bishop, have pages of their own.
 
-Since **0.1.66** she wears a new look made by **Noroi**: an HD skin and long 3D hair, with her ahoge on top. Noroi's Rias
-resource pack is no longer needed.
+Since **0.5.0** she has a whole-body model of her own, with a new pixel-art face and long hair in overlapping strands that hangs,
+bends and follows her as she moves, as Akeno's and Asia's does. It is Malwik's. Before version 0.5.0 the credit for her model goes to
+**Noroi**, who made the HD skin and 3D hair she wore since 0.1.66. Her statue in the [Castle Town](../world/castle-town.md) still
+wears that hair. The pictures on this page show her earlier look.
 
 <div class="grid" markdown>
 
@@ -93,7 +96,7 @@ She chooses from your strengths, from the top of this table down:
 | A [Nekomata or Nekoshou](nekomata.md) worth up to 5, while she has a Rook | Her Rook, as Koneko is |
 | A [Valkyrie](valkyrie.md) worth up to 5, while she has a Rook | Her Rook, as Rossweisse is |
 | A healer, a Balor View holder or anyone with at least 60% of their EP in magicules, worth 4 to 9, while she has it (not a Longinus holder) | Her [Mutation Bishop](peerage.md#mutation-pieces), as Gasper's |
-| A Longinus holder ([Boosted Gear](../boosted-gear/index.md) or [Divine Dividing](../divine-dividing/index.md)) | All 8 Pawns |
+| A Longinus holder ([Boosted Gear](../boosted-gear/index.md), [Divine Dividing](../divine-dividing/index.md), [True Longinus](../true-longinus/index.md) or [Annihilation Maker](../annihilation-maker/index.md)) | All 8 Pawns |
 | Worth 9, or worth 6 or more with aura and magicules each at least 40% of your EP | Her Queen |
 | Worth up to 5, with 3 attack and 30 max health bare-handed and with no potions | A Rook |
 | Worth up to 3, with at least 60% of your EP in magicules | A Bishop |

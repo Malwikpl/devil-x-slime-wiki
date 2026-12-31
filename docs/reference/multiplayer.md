@@ -62,20 +62,24 @@ A King can hide where they are from their own servants with `/dxdtensura hidekin
 
 ## Players who stop coming
 
-Some things exist once per server: Divine Dividing, Crimson Elegy, the tamed Fenrir, Rias's pieces and Michael's cards. If a holder stops playing,
+Some things exist once per server: Divine Dividing, Crimson Elegy, True Longinus, Annihilation Maker, Oath of Dawn, Incursio, the tamed Fenrir, Rias's pieces and Michael's cards. If a holder stops playing,
 an operator can free them (online or not):
 
 | Command | Frees |
 |---|---|
 | `/dxdtensura divinedividing release <player>` | Divine Dividing |
 | `/dxdtensura crimson_elegy release <player>` | [Crimson Elegy](../crimson-elegy/index.md) |
+| `/dxdtensura true_longinus release <player>` | [True Longinus](../true-longinus/index.md) |
+| `/dxdtensura annihilation_maker release <player>` | [Annihilation Maker](../annihilation-maker/index.md) |
+| `/dxdtensura oath_of_dawn release <player>` | [Oath of Dawn](../oath-of-dawn/index.md) |
+| `/dxdtensura incursio release <player>` | [Incursio](../incursio/index.md) |
 | `/dxdtensura fenrir release <player>` | The tamed Fenrir |
 | `/dxdtensura rias release <player>` | A servant of Rias |
 | `/dxdtensura peerage release <player>` | A servant of a player King |
 | `/dxdtensura bravesaints release <player>` | A card holder, whose card goes back |
 
-`autoReleaseEnabled` (off by default) does it by itself for anyone offline for `autoReleaseDays` (30). [Asia](../races/asia.md) goes home
-after 60 minutes out with a player, so one player can't keep her.
+`autoReleaseEnabled` (off by default) does it by itself for anyone offline for `autoReleaseDays` (30). [Asia](../races/asia.md) and [Akeno](../races/akeno.md) go home
+after 60 minutes out with a player, so one player can't keep them.
 
 ## Fair play
 
