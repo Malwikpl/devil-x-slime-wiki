@@ -76,6 +76,8 @@ less, by its max EP (max magicules plus max aura) against yours:
 - Things with no EP (arrows, spells, TNT, falling blocks) get the full time.
 - **There's no list of bosses.** A boss follows the same sum, and no Longinus or holy sword is immune.
 - **A player** is stopped for 3 seconds at most.
+- **[Incursio's](../incursio/index.md#adapting) armour learns it.** Each stop that catches its wearer lasts a quarter less than the
+  one before, down to a quarter of the time.
 
 ## The rest
 

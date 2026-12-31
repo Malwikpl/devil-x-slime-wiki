@@ -49,8 +49,10 @@ Press **Balance Breaker** (mode 2) with the wings out. A countdown starts, like 
 to 1 second. The countdown beats like the red one's.
 
 **The cutscene plays in full every time** (unless the `cutscenes` client setting is off), on Albion's "Vanishing Dragon
-Balance Breaker!", each word shown as he says it: the wings flare, the chest blazes, light pours down, the pieces fly on,
-a split-second impact frame on "BREAKER!", and "SCALE MAIL".
+Balance Breaker!", each word shown as he says it. Remade in **0.5.0**, it is 13.5 seconds filmed shot for shot after the
+anime: the wings of light unfold seen from behind, light gathers on your raised arms, a flare on "Balance", the armour
+rises into the sky as one white shape of light, bursts in on "BREAKER!" with a split-second impact frame, and cools into
+its colours under "SCALE MAIL". The armour's time limit and upkeep count from the cutscene's end.
 
 Press the mode again in the armour to end it.
 

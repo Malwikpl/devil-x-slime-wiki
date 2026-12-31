@@ -11,7 +11,7 @@ hide:
 
 **High School DxD comes to Tensura: Reincarnated.** Devil x Slime is an addon for the Tensura: Reincarnated mod
 (Minecraft 1.21.1, NeoForge). It started with the most iconic powers in DxD, the two Heavenly Dragons' Sacred Gears,
-and now has Asia's Twilight Healing, Kiba's Sword Birth and Sword of Betrayer, Gasper's Forbidden Balor View, Saji's Absorption Line, Salvation Rose and Crimson Elegy (Sacred Gears of our own), Xenovia's Durandal and the
+and now has Asia's Twilight Healing, Kiba's Sword Birth and Sword of Betrayer, Gasper's Forbidden Balor View, Saji's Absorption Line, Cao Cao's True Longinus, Leonardo's Annihilation Maker, four Sacred Gears of our own (Salvation Rose, Crimson Elegy, Oath of Dawn and Incursio), Xenovia's Durandal and the
 fragments of Excalibur with Ex-Durandal, dragon-style flight on its wings, the three
 races of the Three Factions (Devils with their Houses and Evil Pieces, Angels with their Brave Saints, and Fallen
 Angels), Koneko's cat Youkai, Kunou's foxes, Rossweisse's Valkyries, the Stray Devils to hunt, Fenrir to fight or tame and the Gremory family's town
@@ -21,6 +21,11 @@ in Hell. It is growing into the whole DxD world.
 [Download on CurseForge](https://www.curseforge.com/minecraft/mc-mods/devil-x-slime){ .md-button .md-button--primary }
 [Join the Discord](https://discord.gg/kvE52ppS9Z){ .md-button }
 [Install it](getting-started/installation.md){ .md-button }
+
+!!! note "0.5.0 is waiting for CurseForge's review"
+    This wiki describes **0.5.0**. CurseForge is still reviewing that file, so the download there is **0.4.0** for now,
+    without True Longinus, Annihilation Maker, Oath of Dawn, Incursio and Akeno. Until the review is through, the 0.5.0
+    file is on the [Discord](https://discord.gg/kvE52ppS9Z).
 
 ## What's in the mod
 
@@ -107,6 +112,34 @@ in Hell. It is growing into the whole DxD world.
     A second gear of our own: a sword fought with still sheathed. Quick-draw cuts, a towering red cut, and Red Rain, a
     scene in a black-and-white world where every cut lands on the click of the sheath.
 
+-   :material-spear:{ .lg .middle } **[True Longinus](true-longinus/index.md)**
+
+    ---
+
+    Cao Cao's holy spear, the strongest Longinus. A blade that extends across the field, a spinning guard, a beam of
+    light, and a Balance Breaker with the Seven Treasures.
+
+-   :material-ghost:{ .lg .middle } **[Annihilation Maker](annihilation-maker/index.md)**
+
+    ---
+
+    Leonardo's Longinus: monsters made from your own shadow. Hounds, Soldiers, a Wyvern to ride, a Goliath, a Horde, and
+    Anti-monsters made against one kind of enemy.
+
+-   :material-weather-sunset-up:{ .lg .middle } **[Oath of Dawn](oath-of-dawn/index.md)**
+
+    ---
+
+    A third gear of our own: a holy sword hidden in wind, a wave of gold light, a scabbard that keeps you alive, and a
+    fall into the black armour of the Fallen Oath.
+
+-   :material-shield-sword:{ .lg .middle } **[Incursio](incursio/index.md)**
+
+    ---
+
+    A fourth gear of our own: a living dragon armour called out of a key sword. Fists, the spear Neuntote, plates that
+    learn what hurts you, and a dive from the sky.
+
 -   :material-bird:{ .lg .middle } **[Dragon flight](getting-started/flight.md)**
 
     ---
@@ -147,6 +180,13 @@ in Hell. It is growing into the whole DxD world.
     ---
 
     Rias's Bishop: a lost nun you lead home, who heals you and goes out with Rias's servants.
+
+-   :material-lightning-bolt:{ .lg .middle } **[Akeno Himejima](races/akeno.md)**
+
+    ---
+
+    Rias's Queen, the Priestess of Thunder: she pours tea in the clubroom and goes out with Rias's servants, striking
+    what attacks them with Holy Lightning.
 
 -   :material-spear:{ .lg .middle } **[Angels and Fallen Angels](races/angels.md)**
 
@@ -271,7 +311,7 @@ in Hell. It is growing into the whole DxD world.
 
 1. **Install** the mod and its requirements on the client and the server: see [Installation](getting-started/installation.md).
 2. **Reincarnate as a human** and roll the Boosted Gear, Divine Dividing, Twilight Healing, Sword Birth, Forbidden Balor View,
-   Absorption Line, Salvation Rose or Crimson Elegy as your Unique Skill (only one Sacred Gear each, and [only humans](getting-started/first-gear.md#only-in-humans) roll them).
+   Absorption Line, Salvation Rose, Crimson Elegy, True Longinus, Annihilation Maker, Oath of Dawn or Incursio as your Unique Skill (only one Sacred Gear each, and [only humans](getting-started/first-gear.md#only-in-humans) roll them).
 3. **Put the skill on an ability slot** in Tensura's Status Menu (default **B**) and press the slot key (**Z**, **X** or
    **C**) to summon your gear.
 4. **Use it.** Every use earns mastery, and mastery unlocks the rest. [Your first Sacred Gear](getting-started/first-gear.md)

@@ -1,7 +1,8 @@
 # Asia Argento
 
 Asia Argento, the gentle nun with [Twilight Healing](../twilight-healing/index.md), becomes [Rias's](rias.md) Bishop. An NPC, added in **0.2.78**. There's one Asia per world.
-Her two outfits, the nun dress and the Kuoh uniform, are Noroi's models.
+She has two outfits, the nun dress and the Kuoh uniform. Since **0.5.0** her models are Malwik's, with a new pixel-art face and long strand hair. Before version 0.5.0 the credit for her models goes to **Noroi**.
+The pictures on this page show her earlier look.
 
 <div class="grid" markdown>
 
@@ -53,7 +54,7 @@ In the clubroom she sits on a sofa, walks about, prays by the window, and can't 
 
 ## Out with you
 
-Rias's servants can take her along (**Come with me**, one at a time). She follows, keeps out of melee and heals her side with Twilight Healing's full numbers: Touch, a healing arrow
+Rias's servants can take her along (**Come with me**, one at a time; [Akeno](akeno.md) can be out too). She follows, keeps out of melee and heals her side with Twilight Healing's full numbers: Touch, a healing arrow
 from range, and the Healing Field for two or more. Some monsters turn on her when she heals.
 
 Out, she can be hurt, and the blow that would kill her knocks her out instead: she's taken home to rest until the next day. Low on magicules she stops healing until she's back at half.

@@ -1,7 +1,8 @@
 # Your first Sacred Gear
 
-Devil x Slime's Sacred Gears are Tensura **Unique Skills**. There are eight: the rival Heavenly Dragons, Asia's healing
-rings, Kiba's swords, Gasper's eyes, Saji's lines, and Salvation Rose and Crimson Elegy, gears of our own.
+Devil x Slime's Sacred Gears are Tensura **Unique Skills**. There are twelve: the rival Heavenly Dragons, Asia's healing
+rings, Kiba's swords, Gasper's eyes, Saji's lines, Cao Cao's spear, Leonardo's monsters, and four gears of our own:
+Salvation Rose, Crimson Elegy, Oath of Dawn and Incursio.
 
 | Sacred Gear | Inside | What it is |
 |---|---|---|
@@ -12,17 +13,23 @@ rings, Kiba's swords, Gasper's eyes, Saji's lines, and Salvation Rose and Crimso
 | [Forbidden Balor View](../balor-view/index.md) | no dragon | A time stop in your eyes: what you look at hangs in the air until its time is up |
 | [Absorption Line](../absorption-line/index.md) | Vritra, the Prison Dragon | Black lines that tie enemies down, drink their power and pass it on |
 | [Salvation Rose](../salvation-rose/index.md) | no dragon | A ring with a pink gem and a bow of rose and light: seeking arrows, a rain of arrows and a winged goddess form |
+| [True Longinus](../true-longinus/index.md) | no dragon | Cao Cao's holy spear, the strongest Longinus: a blade that extends, a spinning guard, a beam of light, and the Seven Treasures. One holder per world |
+| [Annihilation Maker](../annihilation-maker/index.md) | no dragon | Leonardo's Longinus: monsters made from your shadow that fight for you. One holder per world |
 | [Crimson Elegy](../crimson-elegy/index.md) | no dragon | A long curved sword fought with still sheathed: quick-draw cuts, a towering red cut and Red Rain. One holder per world |
+| [Oath of Dawn](../oath-of-dawn/index.md) | no dragon | A holy sword hidden in wind: wind cuts, a wave of gold light, and a dark form, the Fallen Oath. One holder per world |
+| [Incursio](../incursio/index.md) | a dragon made into armour | A living armour called out of a key sword: fists, the spear Neuntote, plates that learn what hurts you. One holder per world |
 
 ## Getting one
 
-**Reincarnate as a human.** When Tensura rolls a human's Unique Skill, the seven gears are in the roll, with the same
+**Reincarnate as a human.** When Tensura rolls a human's Unique Skill, all twelve gears are in the roll, with the same
 odds as every other skill in it.
 
 - **One Sacred Gear per player.** You can never hold two. If you have one, no other can be given to you in any way:
   "Albion and Ddraig can't share a host.", or "You already carry a Sacred Gear."
 - **One Divine Dividing per world.** While a player holds Divine Dividing, the roll skips it. Its other way in is the
   [White Dragon Emperor](../world/white-dragon-emperor.md)'s jewel.
+- **One holder per world** for Crimson Elegy, True Longinus, Annihilation Maker, Oath of Dawn and Incursio too: the
+  roll skips each while someone holds it.
 - **The Holy Factor shuts out the dragons.** A player with the [Holy Factor](../durandal/index.md#the-holy-factor) never
   rolls the Boosted Gear or Divine Dividing. The other gears are fine.
 - Tensura's plundering skills can't steal any of them.
@@ -71,6 +78,10 @@ So the road to a Devil with a Sacred Gear is Issei's: start human, roll a gear, 
     /tensura edit ability grant @s dxdtensura:absorption_line
     /tensura edit ability grant @s dxdtensura:salvation_rose
     /tensura edit ability grant @s dxdtensura:crimson_elegy
+    /tensura edit ability grant @s dxdtensura:true_longinus
+    /tensura edit ability grant @s dxdtensura:annihilation_maker
+    /tensura edit ability grant @s dxdtensura:oath_of_dawn
+    /tensura edit ability grant @s dxdtensura:incursio
     ```
 
     Commands give a gear to any race, for testing.
@@ -93,6 +104,18 @@ You can also set a slot with a command: `/ability set <skill> <mode> <slot>`. Fo
 
 **Modes you haven't unlocked yet** are skipped when you switch. A slot still set to one just tells you when it unlocks.
 
+## How magicules come back
+
+Since **0.5.0**. Many powers of the mod cost a share of your maximum magicules. What those take comes back at **0.1% of
+your maximum a second**, the same for a small pool and a big one, wherever you are: a 4% move in 40 seconds, a 30% one
+in 5 minutes. Aura that race powers take as a share works the same way.
+
+- Refill bonuses speed it up. Sleep, potions and drained magicules fill the whole bar.
+- What Tensura's own skills and spells take, and powers with a fixed price such as Boost, refill by the place you're
+  in, as Tensura always does it.
+- Server owners can change the speed: [`gearRefillPercent`](../reference/configuration.md#sacred_gears) in
+  `[sacred_gears]`.
+
 ## Mastery
 
 Using your gear earns Tensura **mastery** for it, the bar in Tensura's skill screen. Mastery is how the gears grow:
@@ -113,6 +136,14 @@ Using your gear earns Tensura **mastery** for it, the bar in Tensura's skill scr
   mastery, and splits its arrows into more as it grows. See [Salvation Rose](../salvation-rose/index.md).
 - Crimson Elegy opens **Red Rain** at 40%, its Great Cut hits all round from 70%, and six bolts follow it at full mastery; the
   sword's attack grows from 16 to 40. See [Crimson Elegy](../crimson-elegy/index.md).
+- True Longinus opens **Holy Radiance** at 50% and **Spear of Destiny** at 75%, and its Balance Breaker can awaken from
+  40%; the spear's attack grows from 25 to 75. See [True Longinus](../true-longinus/index.md).
+- Annihilation Maker opens the **Soldier** and **Anti-monsters** at 25%, the **Wyvern** and the **Horde** at 50% and the
+  **Goliath** at 75%, and its Shadow grows from 4 to 10. See [Annihilation Maker](../annihilation-maker/index.md).
+- Oath of Dawn opens **Dawnbreak** at 25% and **the Fall** at 50%, widens both great waves at 75%, and its dark form
+  lasts longer once mastered. See [Oath of Dawn](../oath-of-dawn/index.md).
+- Incursio opens **Neuntote Cast** and **Unseen** at 25% and **Descent** at 75%, and holds more plates as it grows. See
+  [Incursio](../incursio/index.md).
 
 ## The Sacred Gear panel
 
@@ -122,7 +153,7 @@ see it, and **F1** hides it. Each gear's page explains what its panel shows.
 
 ## Your partner
 
-The dragon sealed in a Heavenly Dragon gear talks to you (Twilight Healing, Sword Birth, Forbidden Balor View and Salvation Rose have no voice, and Absorption Line's Vritra says little). Ddraig (Boosted Gear) and Albion (Divine Dividing) teach you each power the
+The dragon sealed in a Heavenly Dragon gear talks to you (Twilight Healing, Sword Birth, Forbidden Balor View, Salvation Rose, Crimson Elegy, True Longinus, Annihilation Maker, Oath of Dawn and Incursio have no voice, and Absorption Line's Vritra says little). Ddraig (Boosted Gear) and Albion (Divine Dividing) teach you each power the
 first time you use it, warn you when you're running low, and react to what you do, in a small speech box above the
 panel. The client setting `ddraigLines` sets how much of them you see. See [Ddraig and his Bargain](../boosted-gear/ddraig.md).
 
@@ -140,6 +171,11 @@ its gears into that list** every time a world or server starts:
 - `"dxdtensura:absorption_line"`, switched by `addAbsorptionLineToReincarnationPool` (in `[absorption_line]`);
 - `"dxdtensura:salvation_rose"`, switched by `addSalvationRoseToReincarnationPool` (in `[salvation_rose]`);
 - `"dxdtensura:crimson_elegy"`, switched by `addCrimsonElegyToReincarnationPool` (in `[crimson_elegy]`), and skipped while
+  someone in the world holds it;
+- `"dxdtensura:true_longinus"`, switched by `addTrueLonginusToReincarnationPool` (in `[true_longinus]`);
+- `"dxdtensura:annihilation_maker"`, switched by `addAnnihilationMakerToReincarnationPool` (in `[annihilation_maker]`);
+- `"dxdtensura:oath_of_dawn"`, switched by `addOathOfDawnToReincarnationPool` (in `[oath_of_dawn]`);
+- `"dxdtensura:incursio"`, switched by `addToReincarnationPool` in `[incursio]`. Each of these four is skipped while
   someone in the world holds it.
 
 It adds each entry once and leaves the rest of the file alone. Set a switch to `false` and the next start **removes**

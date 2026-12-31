@@ -48,16 +48,20 @@ The Balance Breakers and **Juggernaut Drive** play a cutscene as they form.
 
 | Transformation | First time | After that |
 |---|---|---|
-| Balance Breaker (red Scale Mail) | full, about 7 s | short, 3 s |
+| Balance Breaker (red Scale Mail) | full, about 13 s | short, 3 s |
 | Juggernaut Drive | full, about 34 s, drawn, with its song | short, 3 s |
-| Divine Dividing's Balance Breaker (white Scale Mail) | full | full, every time |
+| Divine Dividing's Balance Breaker (white Scale Mail) | full, 13.5 s | full, every time |
 | Divine Dividing's Juggernaut Drive (the white dragon) | full, about 7 s | short, 3 s |
 | Taking Albion's power | a short cutscene | |
-| [The True Queen](../boosted-gear/promotion-forms.md#the-true-queen) | full, about 6 s | a flash, no cutscene |
+| [The True Queen](../boosted-gear/promotion-forms.md#the-true-queen) | full, about 24 s, with her song | a flash, no cutscene |
 | [Sword of Betrayer](../sword-birth/sword-of-betrayer.md) | full, about 18 s | short, 3 s |
 | [Cycle of Salvation](../salvation-rose/index.md#cycle-of-salvation) | full, about 48 s, with its song | short, 3 s |
 | [The witch](../salvation-rose/index.md#the-witch) | full, about 50 s, drawn, with her song | short, 3 s |
 | [Red Rain](../crimson-elegy/index.md#red-rain) | the full scene, 10 s | a short cut, about 4 s, every time |
+| [Polar Night Longinus Chakravartin](../true-longinus/index.md#polar-night-longinus-chakravartin) | full, about 9 s | short, 2 s |
+| [Dawnbreak](../oath-of-dawn/index.md#dawnbreak) | full, 7 s | short, 3 s |
+| [The Fall](../oath-of-dawn/index.md#the-fall) | full, about 22 s, with its song | short, 2 s |
+| [Incursio's Call](../incursio/index.md#the-call) | full, about 20 s | short, 1.5 s |
 
 - You stand still and **can't be hurt** while it plays, and your head stays level; the mouse can't turn you.
 - **Sneak** skips the rest of it. You still transform.
@@ -66,6 +70,22 @@ The Balance Breakers and **Juggernaut Drive** play a cutscene as they form.
 - `cutscenes = false` turns them off for you: you transform at once.
 - **Watching one again.** An operator can replay any of them with `/dxdtensura cutscene play <name> [full|short] [players]`, with no
   gear needed and nothing gained or lost. See [Commands](commands.md).
+
+**Remade in 0.5.0:** the red Scale Mail's, the white Scale Mail's and the True Queen's cutscenes are new, filmed shot for
+shot after the anime. A Scale Mail's time limit and upkeep now count from the cutscene's end.
+
+### Full cutscenes every time
+
+Since **0.5.0** a game rule plays every transformation's **full** cutscene every time, as if it were the first:
+
+```
+/gamerule dxdFullCutscenes true
+```
+
+It is off by default, kept per world, and on the Create World screen's list of game rules. It covers Balance Breaker,
+both Juggernaut Drives, Sword of Betrayer, Cycle of Salvation, the witch, Red Rain, the True Queen (whose cutscene
+otherwise plays only once), Polar Night Longinus Chakravartin, Oath of Dawn's scenes and Incursio's Call. Sneak still
+skips one, and turning the rule off brings the short ones back.
 
 ## The anime lens
 
@@ -225,3 +245,6 @@ big moments flash.
 | `roseMusic` | `true` | Cycle of Salvation's and the witch's songs, on the Jukebox slider |
 | `bentArms` | `true` | Salvation Rose's shooting poses bend at the elbow; off, straight arms |
 | `witchSky` | `true` | The witch's blood-dusk sky around her; off, the sky stays as it is |
+| `fallenOathSong` | `true` | [The Fallen Oath](../oath-of-dawn/index.md#the-fall)'s song, on the Jukebox slider |
+| `fallenOathLook` | `REMAKE` | The Fallen Oath's remade armour, visor and effects, or `CLASSIC` for the first ones |
+| `incursioMovingHighlight` | `true` | The light slides over [Incursio](../incursio/index.md#the-armour)'s metal and cape as they move; off, it is painted on |

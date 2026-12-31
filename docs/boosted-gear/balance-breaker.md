@@ -34,17 +34,21 @@ limited Scale Mail at a permanent price. See [Ddraig's Bargain](ddraig.md#ddraig
    after 10 minutes worn in total. Pressing again cancels it at no cost.
 2. **At zero the Scale Mail forms**, unless the gauntlet was dismissed or another transformation (or Magic
    Interference) is on you.
-3. **The cutscene.** The camera takes over. The first time it is a full one of about 7 seconds: the jewel blazing on
-   the gauntlet you bring to your chest, "WELSH DRAGON" with your arms spread, the armour forming with "BALANCE
-   BREAKER!", then the wings spread in a wide shot. After that it is a short one of 3 seconds.
+3. **The cutscene.** The camera takes over. The first time it is a full one of about 13 seconds, remade in **0.5.0**
+   and filmed shot for shot after the anime: the jewel on the gauntlet fills with light and bursts green with "WELSH
+   DRAGON", the plates slam on one by one in close cuts with "BALANCE BREAKER!" on Ddraig's call, the camera climbs
+   through a fan of rays as the wings open, then the jewel's ball of light, the helmet face on, and a wipe of fire back
+   to the game. After that it is a short one of 3 seconds.
+    - On your own screen a dark crimson backdrop stands in for the world while it plays.
     - You stand still and can't be hurt while it plays.
+    - The armour's time limit and upkeep count from the cutscene's end.
     - **Sneak** skips the rest; the armour still forms.
     - Players around you see the poses and effects but keep their own camera.
     - The client setting `cutscenes` turns them off for you, and the armour forms at once.
 
 <figure markdown="span">
   ![The Balance Breaker cutscene](../assets/images/cutscene-balance-breaker.jpg){ loading=lazy }
-  <figcaption>The first-time cutscene: the jewel, "WELSH DRAGON", the armour forming, and the wings.</figcaption>
+  <figcaption>The first cutscene, before its 0.5.0 remake: the jewel, "WELSH DRAGON", the armour forming, and the wings.</figcaption>
 </figure>
 
 ## Wearing it

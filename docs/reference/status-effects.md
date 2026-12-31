@@ -36,6 +36,7 @@ The effects Devil x Slime adds, as they appear in your inventory.
 | **God Slayer's Wound** | [Fenrir's](../world/fenrir.md#god-slayer) bite, his Fang and the tamed wolf's bite | Nothing heals you |
 | **Grounded** | [Fenrir's](../world/fenrir.md#the-hunt) leap or howl | You can't fly for 3 s, and the fall doesn't hurt |
 | **Sword of Betrayer** | Being in [Sword of Betrayer](../sword-birth/sword-of-betrayer.md) | Shows the state. Removing it ends the state |
+| **Polar Night Longinus Chakravartin** | Being in [True Longinus's Balance Breaker](../true-longinus/index.md#polar-night-longinus-chakravartin) | Shows the state: you fly, Holy Radiance shines by itself, and the Seven Treasures are yours to throw |
 | **Shadow Prison** | [Absorption Line's](../absorption-line/index.md#shadow-prison) Shadow Prison | You can't walk, jump or teleport, but can still swing and shoot |
 | **Transparency** | [Excalibur Transparency](../excalibur/index.md#the-swords) | You've vanished from everyone else until your first melee hit |
 
